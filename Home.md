@@ -1,7 +1,7 @@
 # Diamond Card Game Wiki
 
 ## Game Overview
-Diamond Card Game is a strategic card game played between human players and bots. The objective is to win diamond cards by playing higher-value cards from your hand. Points are awarded based on the value of the diamond card each round.
+Diamond Card Game is a strategic card game played between human players and bots and bot vs bot . The objective is to win diamond cards by playing higher-value cards from your hand. Points are awarded based on the value of the diamond card each round.
 
 ## Rules
 1. *Decks and Suits*:
