@@ -34,5 +34,3 @@ Diamond Card Game is a strategic card game played between human players and bots
 - You can adjust bot difficulty, number of players, and number of games in the CLI or Streamlit app.
 - Modify strategies in strategies.py to create new bot behaviors.
 
-## License
-This project is open source and available for modification and distribution.
