@@ -29,8 +29,3 @@ Diamond Card Game is a strategic card game played between human players and bots
 
 - *Tie Handling*:
   - When multiple players tie for a diamond card, the points are split using floating-point division, ensuring fair distribution (e.g., 13 points split between 2 winners = 6.5 points each).
-
-## Customization
-- You can adjust bot difficulty, number of players, and number of games in the CLI or Streamlit app.
-- Modify strategies in strategies.py to create new bot behaviors.
-
